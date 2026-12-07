@@ -1,6 +1,6 @@
 certifi==2026.11.20
 charset-normalizer==3.5.3
-idna==3.20
+idna==3.21
 nanoleafapi==2.1.2
 python-decouple==3.8
 requests==2.34.2
